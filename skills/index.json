@@ -1,0 +1,13 @@
+{
+  "skills": [
+    {
+      "name": "powersync",
+      "version": "1b17cd5d384b",
+      "files": [
+        "SKILL.md",
+        "references/examples.md",
+        "references/sync-rules.md"
+      ]
+    }
+  ]
+}
