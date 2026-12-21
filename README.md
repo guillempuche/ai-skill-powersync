@@ -22,11 +22,7 @@ codex plugin add powersync@ai-skill-powersync
 ### Claude Code
 
 ```bash
-# Add marketplace (uses repo slug)
-/plugin marketplace add guillempuche/ai-skill-powersync
-
-# Install plugin (plugin name is topic-only)
-/plugin install powersync@guillempuche-ai-skill-powersync
+/plugin install powersync --marketplace guillempuche/ai-skill-powersync
 ```
 
 ### Gemini CLI
